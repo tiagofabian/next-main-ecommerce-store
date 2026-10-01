@@ -1,0 +1,11 @@
+{
+  "extends": "next/core-web-vitals",
+  "rules": {
+  //   "no-unused-vars": "warn"
+    "react/display-name": "error",
+    "react/forbid-prop-types": "error",
+    "react/no-unsafe": "error",
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "warn"
+  }
+}
